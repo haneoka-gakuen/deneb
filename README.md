@@ -1,7 +1,5 @@
 # Deneb
 
-[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
-
 ![Deneb](docs/brand/header.svg)
 
 **DENEB** — **D**istribution **E**ngine for **N**ative & **E**xecutable **B**uilds

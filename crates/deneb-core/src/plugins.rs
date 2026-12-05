@@ -376,7 +376,7 @@ fn bundle_path_plugin(
         manifest_checksum: _,
     } = loaded;
 
-    let directory = format!("{:x}", Sha256::digest(id.as_bytes()));
+    let directory = hex::encode(Sha256::digest(id.as_bytes()));
     let output = output_root.join(&directory[..16]);
     fs::create_dir_all(&output)?;
     let component_relative = format!("plugins/{}/component.wasm", &directory[..16]);
